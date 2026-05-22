@@ -122,7 +122,7 @@
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <AdditionalLibraryDirectories>D:\LC\cpp\http\3rdparty\opencv\x64\vc15\lib;D:\LC\cpp\http\3rdparty\jsoncpp\x64\lib\Debug;D:\LC\cpp\http\3rdparty\event\x64\lib\Debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
-      <AdditionalDependencies>event.lib;jsoncpp.lib;opencv_world3410.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>event.lib;jsoncpp.lib;opencv_world3410d.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
